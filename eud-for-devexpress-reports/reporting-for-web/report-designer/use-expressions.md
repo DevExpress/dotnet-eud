@@ -11,3 +11,4 @@ Topics in this section describe how to use expressions in a report:
 * [Functions in Expressions](use-expressions/functions-in-expressions.md)
 * [How to: Use Expressions](use-expressions/how-to-use-expressions.md)
 * [Data Binding Modes](use-expressions/data-binding-modes.md)
+* [Display and Filter DateTimeOffset Values](use-expressions/display-and-filter-datetimeoffset-values.md)

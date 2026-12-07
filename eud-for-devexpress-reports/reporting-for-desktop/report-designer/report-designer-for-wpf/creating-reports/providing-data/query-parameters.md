@@ -61,3 +61,22 @@ To create and configure query parameters to filter report data, do the following
 		
 		You can also create a complex expression for a query parameter. To do this, click the ellipsis button for the **Value** property and construct the required expression in the invoked **Expression Editor**.
 8. Click **Finish** to exit the wizard.
+
+<a name="pass-a-datetimeoffset-value-to-a-query-parameter"/>
+
+## Pass a DateTimeOffset Value to a Query Parameter
+Query parameters support the `DateTimeOffset` type, but [report parameters](report-parameters.md) do not. To pass a date entered in the [Parameters Panel](../../document-preview/parameters-panel.md) to a `DateTimeOffset` query parameter, create a report parameter of the **DateTime** type and use the `ToDateTimeOffset` function in the query parameter expression. The function attaches the specified offset to the date and time.
+
+The following example passes a report parameter value to a stored procedure with a `datetimeoffset` argument:
+
+1. In the Data Source Wizard, select a stored procedure with a `datetimeoffset` argument (for example, `@from`). The wizard creates a query parameter of the `DateTimeOffset` type.
+2. Create a `pFrom` report parameter of the **DateTime** type.
+3. Activate the **Expression** check box for the `@from` query parameter and specify the following expression:
+
+	```
+	ToDateTimeOffset(?pFrom, '+04:00')
+	```
+
+When a user enters a date in the Parameters Panel, the stored procedure receives this date with the `+04:00` offset. The function does not convert the value to UTC.
+
+You can also use another report parameter to specify the offset, for example: `ToDateTimeOffset(?pFrom, ?pOffsetMinutes)`.

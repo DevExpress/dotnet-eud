@@ -17,3 +17,6 @@ To sort records in a data-aware report, do the following.
 The report is now ready. Switch to the [Print Preview](../../document-preview.md) tab and view the result.
 
 ![EUD_WpfReportDersigner_Sorting_Result](../../../../images/img123502.png)
+
+> [!NOTE]
+> If you sort data by a `DateTimeOffset` field, the report compares values by point in time (absolute time). The offset does not affect the sort order.

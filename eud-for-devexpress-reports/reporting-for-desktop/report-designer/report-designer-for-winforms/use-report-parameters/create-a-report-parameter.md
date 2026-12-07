@@ -96,6 +96,11 @@ The type of parameter values. The following types are available:
 * Boolean;
 * GUID (Globally Unique Identifier).
 
+> [!NOTE]
+> Report parameters do not support the `DateTimeOffset` type. To pass a `DateTimeOffset` value to a data source, create a **Date and Time** parameter and use the `ToDateTimeOffset` function to convert its value, for example: `ToDateTimeOffset(?pFrom, '+04:00')`. For additional information, refer to the following section: [Pass a DateTimeOffset Value to a Query Parameter](../bind-to-data/specify-query-parameters.md#pass-a-datetimeoffset-value-to-a-query-parameter).
+>
+> To filter a `DateTimeOffset` field at the report level (for example, by the user's local time), refer to the following topic: [Display and Filter DateTimeOffset Values](../use-expressions/display-and-filter-datetimeoffset-values.md).
+
 ### Default Value
 
 A parameter's default value. This value is displayed in the [Parameters panel](parameters-panel.md) when you open a report's **Print Preview**.

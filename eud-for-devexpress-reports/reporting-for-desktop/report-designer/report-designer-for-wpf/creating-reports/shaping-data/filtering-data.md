@@ -29,6 +29,33 @@ To filter a report's data, do the following.
 	
 	To quit the dialog and save the changes, click **OK**.
 
+### Filter DateTimeOffset Fields
+
+Report parameters do not support the `DateTimeOffset` type. To filter a `DateTimeOffset` field by a parameter value, create a **DateTime** parameter and convert values in the filter expression. The `DateTimeOffset` values are compared by point in time.
+
+To filter data by the user's local time, create a [calculated field](../providing-data/calculated-fields.md) of the **DateTime** type (for example, *OrderDateLocal*) with the following expression:
+
+```
+UtcToLocalTime(ToDateTime(SwitchOffset([OrderDate], 0)))
+```
+
+Then compare the calculated field with report parameters in the report's filter string:
+
+```
+[OrderDateLocal] >= ?pFrom And [OrderDateLocal] < ?pTo
+```
+
+To filter data by a specific offset, use the `ToDateTimeOffset()` function to assign the offset to the parameter value:
+
+```
+[OrderDate] >= ToDateTimeOffset(?pFrom, '+09:00')
+```
+
+> [!IMPORTANT]
+> Before you compare a `DateTimeOffset` field with a `DateTime` value, convert the `DateTime` value using the `ToDateTimeOffset()` function. A direct comparison (for example, `[OrderDate] >= #2026-07-15 14:00:00#`) does not filter data as expected.
+
+To filter data at the data source level, bind the report parameter to a query parameter. For more information, refer to the following section: [Pass a DateTimeOffset Value to a Query Parameter](../providing-data/query-parameters.md#pass-a-datetimeoffset-value-to-a-query-parameter).
+
 <a name="datasource"/>
 
 ## Filter Data at the Data Source Level
