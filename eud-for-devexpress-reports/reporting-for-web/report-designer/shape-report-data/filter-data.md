@@ -16,6 +16,6 @@ The topics in this section describe different approaches to filtering data in yo
 
 * [Limit the Number of Records to Display](filter-data/limit-the-number-of-records-to-display.md)
 
-    Options described in this topic allow you to emulate the Top N feature in a sorted report or increase the Print Preview performance by rendering only a subset of a report’s data.
+    Options described in this topic allow you to emulate the Top N feature in a sorted report or increase the Print Preview performance by rendering only a subset of report data.
 
 To filter `DateTimeOffset` fields by report parameters or by the user's local time, refer to the following topic: [Display and Filter DateTimeOffset Values](../use-expressions/display-and-filter-datetimeoffset-values.md).
