@@ -32,3 +32,11 @@ To group records in a report, do the following.
 The report is now ready. Switch to the [Print Preview](../../document-preview.md) tab and view the result.
 
 ![EUD_WpfReportDersigner_Grouping_Result](../../../../images/img123500.png)
+
+## Group by DateTimeOffset Fields
+
+When you group or sort data by a `DateTimeOffset` field, the report converts values to UTC to compare them. Values that are the same point in time fall into the same group, even if their offsets differ. For example, `2026-07-15 14:30 +02:00` and `2026-07-15 21:30 +09:00` are both `2026-07-15 12:30` in UTC, so they are in the same group. The group header displays the offset of the first row in the group.
+
+![Orders grouped by DateTimeOffset values](../../../../images/report-grouped-by-absolute-time.png)
+
+To group data by date and time in a specific time zone, create a [calculated field](../providing-data/calculated-fields.md) that converts the values to that time zone (for example, `ConvertToTimeZone([OrderDate], 'Tokyo Standard Time')`) and group data by this field.

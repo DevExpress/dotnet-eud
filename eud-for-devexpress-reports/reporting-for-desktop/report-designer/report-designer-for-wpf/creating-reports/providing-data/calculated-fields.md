@@ -32,5 +32,33 @@ The report with a calculated field is now ready. Switch to the [Print Preview](.
 
 ![EUD_WpfReportDesigner_CalcField_Result](../../../../images/img123719.png)
 
+## DateTimeOffset Calculated Fields
+
+A calculated field can return a `DateTimeOffset` value. To enable this behavior, set the **Field Type** property to **DateTimeOffset**. If the expression returns a value of another type (for example, `DateTime`), convert the value explicitly. Otherwise, the calculated field returns an empty value.
+
+The `ToDateTimeOffset` function retains the date and time and attaches the specified offset (in minutes or as a string such as `'+04:00'`). For example, the following expression converts `10:00 +00:00` to `10:00 +04:00`:
+
+```
+ToDateTimeOffset([OrderDate], 240)
+```
+
+To retain the point in time and change the offset, use the `SwitchOffset` function. The following expression converts `10:00 +00:00` to `14:00 +04:00`:
+
+```
+SwitchOffset([OrderDate], 240)
+```
+
+To display a `DateTimeOffset` value in UTC without an offset, create a calculated field of the **DateTime** type with the following expression:
+
+```
+ToDateTime(SwitchOffset([OrderDate], 0))
+```
+
+To convert a value to a specific time zone and apply the time zone's daylight saving time rules, use the `ConvertToTimeZone` function with a time zone ID:
+
+```
+ConvertToTimeZone([OrderDate], 'Tokyo Standard Time')
+```
+
 > [!Tip]
 > Calculated fields are defined and persisted at the report level, independent of the underlying data source. They remain part of the report even if you recreate or replace the data source. If a calculated field references a data member that no longer exists in the updated schema, you must update its expression to align with the new structure.
