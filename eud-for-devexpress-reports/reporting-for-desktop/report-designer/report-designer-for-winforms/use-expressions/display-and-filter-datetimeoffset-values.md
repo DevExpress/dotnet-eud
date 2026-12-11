@@ -11,7 +11,7 @@ Reports process `DateTimeOffset` values as follows:
 * Report controls display a value with its stored offset.
 * Filters, sorting, grouping, and summaries use the point in time (absolute time). The offset does not affect the result.
 
-This topic describes how to use expressions to do the following:
+This topic describes how to use expressions to:
 
 * [Display DateTimeOffset values](#display-datetimeoffset-values) with the offset, in UTC, in the user's local time zone, or in a specific time zone.
 * [Filter DateTimeOffset values](#filter-datetimeoffset-values) at the report level or at the data source level.
