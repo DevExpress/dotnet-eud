@@ -41,7 +41,7 @@ Follow the steps below to add a range parameter to a report in the [Report Desig
 
     `InDateRange([ShippedDate], ?paramDateRange_Start, ?paramDateRange_End) `
 
-    Range parameters do not support the `DateTimeOffset` type. To filter a `DateTimeOffset` field by a date range in the user's local time, create a [calculated field](../shape-report-data/use-calculated-fields/calculated-fields-overview.md) of the **Date and Time** type (for example, *OrderDateLocal*) with the `UtcToLocalTime(ToDateTime(SwitchOffset([OrderDate], 0)))` expression. Then reference the calculated field in the filter string:
+    Range parameters do not support the `DateTimeOffset` type. To filter a `DateTimeOffset` field by a date range in the user's local time, create a [calculated field](../shape-report-data/use-calculated-fields/calculated-fields-overview.md) of the **Date and Time** type (for example, *OrderDateLocal*) with the `UtcToLocalTime(ToDateTime(SwitchOffset([OrderDate], 0)))` expression. Then, reference the calculated field in the filter string:
 
     `InDateRange([OrderDateLocal], ?paramDateRange_Start, ?paramDateRange_End)`
 
