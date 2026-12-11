@@ -26,7 +26,7 @@ To filter data by the user's local time, create a [calculated field](../shape-re
 UtcToLocalTime(ToDateTime(SwitchOffset([OrderDate], 0)))
 ```
 
-Then compare the calculated field with report parameters in the report's filter string:
+Next, compare the calculated field with report parameters in the report's filter string:
 
 ```
 [OrderDateLocal] >= ?pFrom And [OrderDateLocal] < ?pTo
