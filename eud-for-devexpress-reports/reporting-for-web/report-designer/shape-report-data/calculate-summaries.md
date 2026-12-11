@@ -10,4 +10,4 @@ Topics in this section describe how to calculate summaries in a report.
 * [Calculate an Advanced Summary](calculate-summaries/calculate-an-advanced-summary.md)
 
 > [!NOTE]
-> The `sumMin()` and `sumMax()` functions support `DateTimeOffset` values and compare them by absolute time. For more information, refer to the following topic section: [Group and Summarize DateTimeOffset Values](../use-expressions/display-and-filter-datetimeoffset-values.md#group-and-summarize-datetimeoffset-values).
+> `sumMin()` and `sumMax()` functions support `DateTimeOffset` values and compare them by absolute time. For more information, refer to the following topic section: [Group and Summarize DateTimeOffset Values](../use-expressions/display-and-filter-datetimeoffset-values.md#group-and-summarize-datetimeoffset-values).
