@@ -34,7 +34,7 @@ Do the following to sort data in your report:
     ![](../../../../images/eurd-win-sort-data-result.png)
 
 > [!NOTE]
-> If you sort data by a `DateTimeOffset` field, the report compares values by point in time (absolute time). The offset does not affect the sort order. For more information, refer to the following topic: [Display and Filter DateTimeOffset Values](../../use-expressions/display-and-filter-datetimeoffset-values.md).
+> If you sort data by a `DateTimeOffset` field, the report compares values by point in time (absolute time). The offset does not affect sort order. For more information, refer to the following topic: [Display and Filter DateTimeOffset Values](../../use-expressions/display-and-filter-datetimeoffset-values.md).
 
 
 ## <a name="interactivity"></a>Interactive Sorting in Print Preview
