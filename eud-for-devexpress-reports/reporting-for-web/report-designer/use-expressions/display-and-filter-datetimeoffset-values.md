@@ -160,7 +160,7 @@ For step-by-step instructions, refer to the following topic section: [Pass a Dat
 
 Grouping, sorting, and summary functions use the point in time of `DateTimeOffset` values:
 
-* The `sumMin()` and `sumMax()` functions return the earliest and latest points in time.
+* `sumMin()` and `sumMax()` functions return the earliest and latest points in time.
 * If you group data by a `DateTimeOffset` field, the report converts values to UTC to compare them. Values that are the same point in time fall into the same group, even if their offsets differ. For example, `2026-07-15 14:30 +02:00` and `2026-07-15 21:30 +09:00` are both `2026-07-15 12:30` in UTC, so they fall into the same group. The group header displays the offset of the first row in the group.
 
 The following image displays orders grouped by the *OrderDate* field. Each group header displays the offset of the first row in the group:
