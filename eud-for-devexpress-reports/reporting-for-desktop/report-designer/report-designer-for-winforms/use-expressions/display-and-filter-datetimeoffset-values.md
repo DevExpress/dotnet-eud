@@ -17,7 +17,7 @@ This topic describes how to use expressions to do the following:
 * [Filter DateTimeOffset values](#filter-datetimeoffset-values) at the report level or at the data source level.
 * [Group and summarize DateTimeOffset values](#group-and-summarize-datetimeoffset-values).
 
-For the list of functions that process `DateTimeOffset` values, refer to the following topic: [Functions in Expressions](functions-in-expressions.md#date-and-time-functions).
+For a list of functions that process `DateTimeOffset` values, refer to the following topic: [Functions in Expressions](functions-in-expressions.md#date-and-time-functions).
 
 ## Display DateTimeOffset Values
 
