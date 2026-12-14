@@ -17,6 +17,9 @@ In Navigation mode, you can move focus between the following dashboard layout el
 | Action | Keys |
 | --- | --- |
 | Move focus to the previous or next layout element. | <kbd>Tab</kbd> / <kbd>Shift</kbd> + <kbd>Tab</kbd> |
+| Move focus to the previous or next element in the dashboard title. | <kbd>Left Arrow</kbd> or <kbd>Right Arrow</kbd> |
+| Move focus to the first or last element in the dashboard title. | <kbd>Home</kbd> or <kbd>End</kbd> |
+| Activate the focused button in the dashboard title. | <kbd>Enter</kbd> or <kbd>Space</kbd> |
 | Switch to Interaction mode when a dashboard item is focused. | <kbd>Enter</kbd> |
 | Exit Interaction mode. | <kbd>Esc</kbd> |
 
@@ -34,6 +37,10 @@ Use the following keys for dashboard items:
 | Move focus to the previous or next card in a Card item. | <kbd>Left Arrow</kbd> or <kbd>Right Arrow</kbd> |
 | Move focus to the previous or next available element in a dashboard item caption. | <kbd>Left Arrow</kbd> or <kbd>Right Arrow</kbd> |
 | Move focus to the first or last available element in a dashboard item caption. | <kbd>Home</kbd> or <kbd>End</kbd> |
+| Activate the focused button in a dashboard item caption. | <kbd>Enter</kbd> or <kbd>Space</kbd> |
+| Move focus between column headers, row headers, and the data area in a Pivot item. | <kbd>Tab</kbd> or <kbd>Shift</kbd> + <kbd>Tab</kbd> |
+| Move focus between header cells in a Pivot item. | <kbd>Up Arrow</kbd>, <kbd>Down Arrow</kbd>, <kbd>Left Arrow</kbd>, or <kbd>Right Arrow</kbd> |
+| Expand or collapse the focused header in a Pivot item. | <kbd>Enter</kbd> or <kbd>Space</kbd> |
 | Exit Interaction mode. | <kbd>Esc</kbd> | 
 
 > [!NOTE]

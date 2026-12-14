@@ -29,10 +29,7 @@ In **server mode**, the Dashboard does not have simultaneous access to bound dat
 * [Stored procedures](../work-with-data/stored-procedures.md) are not supported in server mode.
 * Stored procedures executed using custom SQL are not supported in server mode.
 * Some [calculated fields](../work-with-data/creating-calculated-fields.md) cannot be evaluated in server mode.
-* The [Count Distinct](../data-shaping/summarization.md) summary function is not supported for the following database engines:
-	* Microsoft Access
-	* Microsoft SQL Server CE
-* The [Median](../data-shaping/summarization.md) summary function is supported for the Oracle data provider only.
+* Support for the Var, Varp, StdDev, StdDevp, Count Distinct, Median, and Mode [summary functions](../data-shaping/summarization.md) in server mode depends on the database provider. Refer to the following help topic for details: [Aggregate Function Support in Server Mode](../data-analysis/aggregations/summary-level-aggregations.md#aggregate-function-support-in-server-mode).
 * The [Bound Image](../dashboard-item-settings/images/image-types-overview.md) and [Grid](../dashboard-item-settings/grid.md) dashboard items cannot display images from the following types of databases:
 	* Microsoft SQL Server
 	* MySQL
