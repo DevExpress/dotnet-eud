@@ -34,9 +34,9 @@ Support for certain aggregate functions in server mode depends on the database p
 
 | Database Provider | Var | Varp | StdDev | StdDevp | CountDistinct | Median | Mode |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Microsoft SQL Server | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png)[^1] | ![Not supported](../../images/icon-not.png) |
+| Microsoft SQL Server | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png)<sup>1</sup> | ![Not supported](../../images/icon-not.png) |
 | Microsoft SQL Server CE | ![Not supported](../../images/icon-not.png) | ![Not supported](../../images/icon-not.png) | ![Not supported](../../images/icon-not.png) | ![Not supported](../../images/icon-not.png) | ![Not supported](../../images/icon-not.png) | ![Not supported](../../images/icon-not.png) | ![Not supported](../../images/icon-not.png) |
-| PostgreSQL | ![Supported](../../images/icon-yes18710.png)[^2] | ![Supported](../../images/icon-yes18710.png)[^2]| ![Supported](../../images/icon-yes18710.png)[^2] | ![Supported](../../images/icon-yes18710.png)[^2] | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) |
+| PostgreSQL | ![Supported](../../images/icon-yes18710.png)<sup>2</sup> | ![Supported](../../images/icon-yes18710.png)<sup>2</sup>| ![Supported](../../images/icon-yes18710.png)<sup>2</sup> | ![Supported](../../images/icon-yes18710.png)<sup>2</sup> | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) |
 | MySQL | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Not supported](../../images/icon-not.png) | ![Not supported](../../images/icon-not.png) |
 | Oracle | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) |
 | SAP HANA | ![Supported](../../images/icon-yes18710.png) | ![Not supported](../../images/icon-not.png) | ![Not supported](../../images/icon-not.png) | ![Not supported](../../images/icon-not.png) | ![Supported](../../images/icon-yes18710.png) | ![Supported](../../images/icon-yes18710.png) | ![Not supported](../../images/icon-not.png) |
@@ -55,8 +55,9 @@ Support for certain aggregate functions in server mode depends on the database p
 ![Supported](../../images/icon-yes18710.png)  - supported.  
 ![Not supported](../../images/icon-not.png) - not supported.
 
-[^1]: `Median` requires SQL Server 2022 (16.x) or later or Azure SQL.
-[^2]: `Var`, `Varp`, `StdDev`, and `StdDevp` are supported in PostgreSQL 8.2 and later.
+<sup>1</sup> `Median` requires SQL Server 2022 (16.x) or later or Azure SQL.
+
+<sup>2</sup> `Var`, `Varp`, `StdDev`, and `StdDevp` are supported in PostgreSQL 8.2 and later.
 
 ## Intermediate Level Aggregations
 The Web Dashboard can aggregate and summarize data on different levels.
