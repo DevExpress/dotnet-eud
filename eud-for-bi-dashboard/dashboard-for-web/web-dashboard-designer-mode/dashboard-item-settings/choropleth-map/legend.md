@@ -14,5 +14,5 @@ The following options are available.
 
 | Option | Description |
 |---|---|
-| **Show Legend** | Allows you to control the visibility of legend. |
+| **Show Color Legend** | Allows you to control the visibility of legend. |
 | **Position** | Specifies the legend's position on a map. |

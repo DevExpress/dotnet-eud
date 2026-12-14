@@ -18,6 +18,9 @@ This section consists of the following subsections.
 * [Delta](choropleth-map/delta.md)
 	
 	Details how to use delta to color the map shapes.
+* [Map Coloring](choropleth-map/map-coloring.md)
+	
+	Describes how to change palette and scale settings used to color map shapes.
 * [Map Navigation](choropleth-map/map-navigation.md)
 	
 	Explains how to manage map zooming and scrolling.

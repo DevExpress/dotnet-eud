@@ -168,6 +168,8 @@ items:
         href: web-dashboard-designer-mode/dashboard-item-settings/choropleth-map/providing-data.md
       - name: Delta
         href: web-dashboard-designer-mode/dashboard-item-settings/choropleth-map/delta.md
+      - name: Map Coloring
+        href: web-dashboard-designer-mode/dashboard-item-settings/choropleth-map/map-coloring.md
       - name: Map Navigation
         href: web-dashboard-designer-mode/dashboard-item-settings/choropleth-map/map-navigation.md
       - name: Interactivity
