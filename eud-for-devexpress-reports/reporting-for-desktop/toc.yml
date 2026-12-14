@@ -456,6 +456,8 @@
       href: report-designer/report-designer-for-winforms/use-expressions/how-to-use-expressions.md
     - name: Data Binding Modes
       href: report-designer/report-designer-for-winforms/use-expressions/data-binding-modes.md
+    - name: Display and Filter DateTimeOffset Values
+      href: report-designer/report-designer-for-winforms/use-expressions/display-and-filter-datetimeoffset-values.md
   - name: Use Report Scripts
     href: report-designer/report-designer-for-winforms/use-report-scripts.md
   - name: Print, Preview and Export Reports

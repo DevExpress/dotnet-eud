@@ -32,3 +32,6 @@ To calculate summaries (totals) within a report, follow the instructions below.
 Switch your report to the [Print Preview](../../document-preview.md) tab to view the result.
 
 ![EUD_WpfReportDersigner_Summaries_Result](../../../../images/img123599.png)
+
+> [!NOTE]
+> The `sumMin()` and `sumMax()` functions support `DateTimeOffset` values and compare them by absolute time: they return the earliest and latest points in time.

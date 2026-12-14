@@ -31,6 +31,9 @@ This tutorial illustrates how to filter data at the report data source level, as
     * Criteria operator, such as **Equals**, **Is less than**, **Is between**, etc.
     * A static operand value, another data field or a query parameter. See the [Specify Query Parameters](../../bind-to-data/specify-query-parameters.md) topic to learn about embedding these parameters into filter conditions.
 
+    > [!TIP]
+    > Report parameters do not support the `DateTimeOffset` type. To filter a `DateTimeOffset` field, create a **Date and Time** report parameter and convert its value in the query parameter expression. For more information, refer to the following topic section: [Pass a DateTimeOffset Value to a Query Parameter](../../bind-to-data/specify-query-parameters.md#pass-a-datetimeoffset-value-to-a-query-parameter).
+
     You can arrange specific conditions into groups with **And**, **Or**, **Not And**, and **Not Or** operators.
 
 Switch to [Print Preview](../../preview-print-and-export-reports.md) to see the result.

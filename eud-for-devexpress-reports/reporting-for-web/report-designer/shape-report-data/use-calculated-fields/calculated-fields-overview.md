@@ -49,6 +49,22 @@ The type of a value returned by a calculated field is defined by its **Field Typ
 
 If a calculated field expression involves the use of different types, it is necessary to convert them to the same type (e.g., **Max(ToDecimal([Quantity]),[UnitPrice])**)
 
+A calculated field can return a `DateTimeOffset` value. To enable this behavior, set the field type to **Date and Time Offset**. If the expression returns a value of another type (for example, `DateTime`), convert the value explicitly. Otherwise, the calculated field returns an empty value.
+
+The `ToDateTimeOffset` function retains the date and time and attaches the specified offset (in minutes or as a string such as `'+04:00'`). For example, the following expression converts `10:00 +00:00` to `10:00 +04:00`:
+
+```
+ToDateTimeOffset([OrderDate], 240)
+```
+
+To retain the point in time and change the offset, use the `SwitchOffset` function. The following expression converts `10:00 +00:00` to `14:00 +04:00`:
+
+```
+SwitchOffset([OrderDate], 240)
+```
+
+For additional information, refer to the following topic: [Display and Filter DateTimeOffset Values](../../use-expressions/display-and-filter-datetimeoffset-values.md).
+
 Although a value that is returned by a calculated field is usually converted to a string (to be displayed in a text-aware report control), it can return a value of any kind. For example, if a database field contains an image, you can set a calculated field's expression to "=...", after which this calculated field can be bound to the [Picture Box](../../use-report-elements/use-basic-report-controls/picture-box.md) control.
 
 To construct a valid aggregate expression, use the following format, which consists of four parts.

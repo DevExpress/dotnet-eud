@@ -70,6 +70,25 @@ Below, you can see how a value is specified for a query parameter within the Dat
 		
 	![](../../images/eurd-web-query-parameters-expression-editor.png)
 
+## Pass a DateTimeOffset Value to a Query Parameter
+Query parameters support the `DateTimeOffset` type, but report parameters do not. To pass a date entered in the **Parameters** panel to a `DateTimeOffset` query parameter, create a **Date and Time** report parameter and use the [ToDateTimeOffset](../use-expressions/functions-in-expressions.md#date-and-time-functions) function in the query parameter expression (for example, `ToDateTimeOffset(?pFrom, '+04:00')`). The function attaches the specified offset to the date and time.
+
+The following example passes a report parameter value to a stored procedure with a `datetimeoffset` argument:
+
+1. In the Data Source Wizard, select a stored procedure with a `datetimeoffset` argument (for example, `@from`). The wizard creates a query parameter of the **Date and Time with Offset** type.
+1. Create a `pFrom` [report parameter](../use-report-parameters/create-a-report-parameter.md) of the **Date and Time** type.
+1. Set the `@from` query parameter's **Type** to **Expression**, click the **Value** property's ellipsis button, and specify the following expression in the [Expression Editor](../report-designer-tools/expression-editor.md):
+
+	```
+	ToDateTimeOffset(?pFrom, '+04:00')
+	```
+
+When a user enters a date in the **Parameters** panel, the stored procedure receives this date with the `+04:00` offset. The function does not convert the value to UTC.
+
+You can also use another report parameter to specify the offset, for example: `ToDateTimeOffset(?pFrom, ?pOffsetMinutes)`.
+
+For additional information on how to display and filter `DateTimeOffset` values, refer to the following topic: [Display and Filter DateTimeOffset Values](../use-expressions/display-and-filter-datetimeoffset-values.md).
+
 ## Pass a Multi-Value Parameter Value to a Query
 You can map [multi-value parameters](../use-report-parameters/multi-value-report-parameters.md) to query parameters. 
 For instance, the following query selects the orders whose IDs can be found within the values the _\@OrderID_ query parameter provides.

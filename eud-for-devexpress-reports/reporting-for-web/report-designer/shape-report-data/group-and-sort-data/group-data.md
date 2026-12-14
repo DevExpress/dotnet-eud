@@ -44,6 +44,14 @@ The resulting report looks as follows:
 
 ![](../../../images/eurd-web-group-data-result.png)
 
+## <a name="datetimeoffset"></a>Group and Sort by DateTimeOffset Fields
+
+When you group or sort data by a `DateTimeOffset` field, the report converts values to UTC to compare them. Values that are the same point in time fall into the same group, even if their offsets differ. For example, `2026-07-15 14:30 +02:00` and `2026-07-15 21:30 +09:00` are both `2026-07-15 12:30` in UTC, so they are in the same group. The group header displays the offset of the first row in the group.
+
+![Orders grouped by DateTimeOffset values](../../../images/report-grouped-by-absolute-time.png)
+
+To group data by date and time in a specific time zone, create a [calculated field](../use-calculated-fields/calculated-fields-overview.md) that converts the values to that time zone and group data by this field. For more information, refer to the following topic: [Display and Filter DateTimeOffset Values](../../use-expressions/display-and-filter-datetimeoffset-values.md).
+
 ## <a name="options"></a>Specify the Group's Settings
 Expand the **Group Fields** section to customize the group's layout settings:
 

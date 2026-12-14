@@ -40,6 +40,12 @@ Follow the steps below to add a range parameter to a report in the [Report Desig
 
     ![Reference the created range parameter in the filter string](../../../images/use-date-ranges-filterstring.png)
 
+    Range parameters do not support the `DateTimeOffset` type. To filter a `DateTimeOffset` field by a date range in the user's local time, create a [calculated field](../shape-report-data/use-calculated-fields/calculated-fields-overview.md) of the **Date and Time** type (for example, *OrderDateLocal*) with the `UtcToLocalTime(ToDateTime(SwitchOffset([OrderDate], 0)))` expression. Then reference the calculated field in the filter string:
+
+    `InDateRange([OrderDateLocal], ?paramDateRange_Start, ?paramDateRange_End)`
+
+    For more information, refer to the following topic: [Display and Filter DateTimeOffset Values](../use-expressions/display-and-filter-datetimeoffset-values.md).
+
 
 When you switch to the report's **Print Preview** tab, the [Parameters panel](parameters-panel.md) displays the newly created range parameter. Click the editor to set a range. The editor type depends on the parameter type:
 

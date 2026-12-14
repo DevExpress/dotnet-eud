@@ -16,6 +16,32 @@ You can reference a report parameter in the report's filter string. This allows 
 > [!TIP]
 > When you use a report's filter string to filter data, all the data is loaded from a data source before the filter is applied. If you use a large dataset, filter data at the data source level. Refer to the following topic for more information: [Filter Data at the Data Source Level](../shape-report-data/filter-data/filter-data-at-the-data-source-level.md). 
 
+### Filter DateTimeOffset Fields
+
+Report parameters do not support the `DateTimeOffset` type. To filter a `DateTimeOffset` field by a parameter value, create a **Date and Time** parameter and convert values in the filter expression.
+
+To filter data by the user's local time, create a [calculated field](../shape-report-data/use-calculated-fields/calculated-fields-overview.md) of the **Date and Time** type (for example, *OrderDateLocal*) with the following expression:
+
+```
+UtcToLocalTime(ToDateTime(SwitchOffset([OrderDate], 0)))
+```
+
+Then compare the calculated field with report parameters in the report's filter string:
+
+```
+[OrderDateLocal] >= ?pFrom And [OrderDateLocal] < ?pTo
+```
+
+To filter data by a specific offset, use the `ToDateTimeOffset()` function to assign the offset to the parameter value:
+
+```
+[OrderDate] >= ToDateTimeOffset(?pFrom, '+09:00')
+```
+
+The `DateTimeOffset` values are compared by point in time. To filter data at the data source level, bind the report parameter to a query parameter. For more information, refer to the following topic section: [Pass a DateTimeOffset Value to a Query Parameter](../bind-to-data/specify-query-parameters.md#pass-a-datetimeoffset-value-to-a-query-parameter).
+
+For more information, refer to the following topic: [Display and Filter DateTimeOffset Values](../use-expressions/display-and-filter-datetimeoffset-values.md).
+
 ## Reference in Expressions
 
 You can reference a report parameter in [expressions](../use-expressions.md) of [controls](../use-report-elements/use-basic-report-controls.md) and [calculated fields](../shape-report-data/use-calculated-fields/calculated-fields-overview.md).

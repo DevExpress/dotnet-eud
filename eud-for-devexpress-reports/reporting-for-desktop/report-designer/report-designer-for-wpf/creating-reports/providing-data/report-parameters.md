@@ -63,6 +63,9 @@ To create report parameters, follow the steps below.
 3. In the invoked **Add New Parameter** dialog, set the created parameter's **Name** and **Description** properties and make sure to set its **Type** to an appropriate value. To display this parameter in the [Print Preview](../../document-preview.md), enable the **Show in the parameters panel** option.
 	
 	![EUD_WpfReportDesigner_Parametrized_2](../../../../images/img123798.png)
+
+	> [!NOTE]
+	> Report parameters do not support the `DateTimeOffset` type. To pass a `DateTimeOffset` value to a data source, create a **DateTime** parameter and use the `ToDateTimeOffset` function to convert its value, for example: `ToDateTimeOffset(?pFrom, '+04:00')`. For additional information, refer to the following section: [Pass a DateTimeOffset Value to a Query Parameter](query-parameters.md#pass-a-datetimeoffset-value-to-a-query-parameter).
 4. To assign a list of values to this report parameter, enable the **Supports the collection of standard values** option.
 	
 	In the **Dynamic values** tab, you can specify a parameter's data source, data member, value member and display member. The value member defines a data field that provides values to the parameter. The display member defines a data field that provides display names for parameter values, i.e., how these values appear in the user interface available in a [Print Preview](../../document-preview.md).

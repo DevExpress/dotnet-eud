@@ -51,6 +51,8 @@ When used in this manner, you can filter data displayed within an individual rep
 
 You can also bind data source parameters to report parameters and filter data at the data source level. Refer to the following help topic for more information: [Reference Report Parameters](use-report-parameters/reference-report-parameters.md).
 
+Report parameters do not support the `DateTimeOffset` type. To filter `DateTimeOffset` fields, use **Date and Time** parameters and convert values in the filter expression. For more information, refer to the following topic: [Display and Filter DateTimeOffset Values](use-expressions/display-and-filter-datetimeoffset-values.md).
+
 ## Specify Parameter Values
 
 Available report parameters appear within a report’s **Print Preview** window (inside the [Parameters panel](use-report-parameters/parameters-panel.md)). Use this panel to specify desired parameter values:
