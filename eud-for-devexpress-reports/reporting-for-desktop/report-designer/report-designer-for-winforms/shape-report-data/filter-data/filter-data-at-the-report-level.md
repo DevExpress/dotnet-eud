@@ -54,6 +54,7 @@ To filter data by a specific offset, use the `ToDateTimeOffset()` function to as
 [OrderDate] >= ToDateTimeOffset(?pFrom, '+09:00')
 ```
 
-The `DateTimeOffset` values are compared by point in time. To filter data at the data source level, bind the report parameter to a query parameter. For more information, refer to the following topic section: [Pass a DateTimeOffset Value to a Query Parameter](../../bind-to-data/specify-query-parameters.md#pass-a-datetimeoffset-value-to-a-query-parameter).
+The report converts `DateTimeOffset` values to UTC to compare them.. To filter data at the data source level, bind the report parameter to a query parameter. For more information, refer to the following topic section: [Pass a DateTimeOffset Value to a Query Parameter](../../bind-to-data/specify-query-parameters.md#pass-a-datetimeoffset-value-to-a-query-parameter).
+
 
 For more information, refer to the following topic: [Display and Filter DateTimeOffset Values](../../use-expressions/display-and-filter-datetimeoffset-values.md).
