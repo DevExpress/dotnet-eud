@@ -19,7 +19,7 @@ The list below illustrates the Choropleth Map's data sections.
 * **Attribute** - Processed as _Dimension_ - Allows you to associate map shapes with data source field values. To learn more about attributes, see the [Map Attributes](providing-maps.md) section.
 * **Maps** - Processed as _Measure_ - Contains data items whose values are used to color map shapes. Map shape colors vary based on the map type.
 	
-	By default, map shapes are colored depending on the provided values. If you add an additional target value, the coloring of map shapes depends on the difference between two values called [Delta](delta.md).
+	By default, map shapes are colored depending on the provided values. To change colors and value ranges, see [Map Coloring](map-coloring.md). If you add an additional target value, the coloring of map shapes depends on the difference between two values called [Delta](delta.md).
 * **Tooltip Measures** - Processed as _Measure_ - Allows you to add supplementary content to the tooltips. Add the required measures to provide additional data.
 	
 	![wdd-choropleth-map-tooltips](../../../images/img125400.png)
