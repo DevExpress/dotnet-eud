@@ -1,0 +1,26 @@
+name: Build EUD with doc.ctor
+
+on:
+  workflow_dispatch:
+
+jobs:
+  eud-build:
+    runs-on: ubuntu-latest
+    environment: doc.ctor
+    steps:
+      - name: Generate GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ secrets.DOCCTOR_AUTOMATION_APP_CLIENTID }}
+          private-key: ${{ secrets.DOCCTOR_AUTOMATION_APP_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: doc.ctor-actions
+          permission-actions: write
+      - name: Trigger internal workflow
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: >
+          gh workflow run eud.yml --repo DevExpress/doc.ctor-actions --ref main
+          -f source_branch="$GITHUB_REF_NAME"
+          -f content_stamp="$GITHUB_SHA"
