@@ -6,6 +6,7 @@ on:
 jobs:
   eud-build:
     runs-on: ubuntu-latest
+    environment: doc.ctor
     steps:
       - name: Generate GitHub App token
         id: app-token
