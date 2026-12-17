@@ -6,17 +6,21 @@ on:
 jobs:
   eud-build:
     runs-on: ubuntu-latest
+    environment: doc.ctor
     steps:
-      - name: Trigger internal workflow via GitHub API
-        run: |
-          curl -X POST \
-            -H "Authorization: token ${{ secrets.DOCCTOR_ACTIONS_API_TOKEN }}" \
-            -H "Accept: application/vnd.github+json" \
-            https://api.github.com/repos/DevExpress/doc.ctor-actions/actions/workflows/eud.yml/dispatches \
-            -d '{
-              "ref":"main",
-              "inputs": {
-                "source_branch": "${{ github.ref_name}}",
-                "content_stamp": "${{ github.sha }}"
-              }
-            }'
+      - name: Generate GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ secrets.DOCCTOR_AUTOMATION_APP_CLIENTID }}
+          private-key: ${{ secrets.DOCCTOR_AUTOMATION_APP_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: doc.ctor-actions
+          permission-actions: write
+      - name: Trigger internal workflow
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: >
+          gh workflow run eud.yml --repo DevExpress/doc.ctor-actions --ref main
+          -f source_branch="$GITHUB_REF_NAME"
+          -f content_stamp="$GITHUB_SHA"
