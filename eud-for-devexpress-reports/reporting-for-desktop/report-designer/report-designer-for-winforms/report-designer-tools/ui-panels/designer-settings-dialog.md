@@ -114,6 +114,10 @@ This category contains application-wide settings related to data binding.
 
    Specifies whether to expand date-time fields in the Field List panel to reveal their components so you can directly bind them to report controls.
 
+* Date-Time Component Binding Mode
+
+   Specifies how report controls extract date-time components from bound field values.
+
 ### New Report
 
 This category contains default settings for **all new reports** created in the Report Designer.
