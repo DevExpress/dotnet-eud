@@ -43,7 +43,8 @@ Before you [export a document](export-a-document.md) to PDF, you can specify PDF
 
 	Specifies whether to conform the exported PDF document to the PDF/UA (Universal Accessibility) standard. The following values are available:
 	* **PDF/UA-1** — based on **ISO 14289-1** and PDF 1.7.
-	<!-- * **PDF/UA-2** — based on **ISO 14289-2** and PDF 2.0. -->
+	* **PDF/UA-2** — based on **ISO 14289-2** and PDF 2.0.
+	
 * **Page Range**
 	
 	Specifies a range of pages that will be included in the resulting file. To separate page numbers, use commas. To set page ranges, use hyphens.
